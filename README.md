@@ -6,6 +6,7 @@ Solutions and approaches to various LeetCode problems covering core Data Structu
 ## Array
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
@@ -14,5 +15,18 @@ Solutions and approaches to various LeetCode problems covering core Data Structu
 ## Sorting
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0217-contains-duplicate) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0215-kth-largest-element-in-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
