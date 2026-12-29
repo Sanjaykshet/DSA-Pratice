@@ -8,6 +8,7 @@ Solutions and approaches to various LeetCode problems covering core Data Structu
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0217-contains-duplicate) |
+| [1046-last-stone-weight](https://github.com/Sanjaykshet/DSA-pratice/tree/master/1046-last-stone-weight) |
 ## Hash Table
 |  |
 | ------- |
@@ -26,6 +27,7 @@ Solutions and approaches to various LeetCode problems covering core Data Structu
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1046-last-stone-weight](https://github.com/Sanjaykshet/DSA-pratice/tree/master/1046-last-stone-weight) |
 ## Quickselect
 |  |
 | ------- |
