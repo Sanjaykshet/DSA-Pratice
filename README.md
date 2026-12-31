@@ -6,6 +6,7 @@ Solutions and approaches to various LeetCode problems covering core Data Structu
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0078-subsets) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0217-contains-duplicate) |
 | [0621-task-scheduler](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0621-task-scheduler) |
@@ -81,4 +82,12 @@ Solutions and approaches to various LeetCode problems covering core Data Structu
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0621-task-scheduler) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
