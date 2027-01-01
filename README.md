@@ -7,6 +7,7 @@ Solutions and approaches to various LeetCode problems covering core Data Structu
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0078-subsets) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0217-contains-duplicate) |
@@ -87,6 +88,7 @@ Solutions and approaches to various LeetCode problems covering core Data Structu
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Sanjaykshet/DSA-pratice/tree/master/0078-subsets) |
 ## Bit Manipulation
 |  |
